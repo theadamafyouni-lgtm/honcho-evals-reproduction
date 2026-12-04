@@ -1,6 +1,6 @@
-An independent reproduction of Honcho's published eval numbers, with suggestions for improving them.
-
 # honcho-evals-reproduction
+
+An independent reproduction of Honcho's published eval numbers, with suggestions for improving them.
 
 Plastic Labs publishes Honcho's benchmark results at [honcho.dev/evals](https://honcho.dev/evals/) and the raw per-question results in [plastic-labs/honcho-benchmarks](https://github.com/plastic-labs/honcho-benchmarks). This repository recomputes the numbers on that page from those raw files and reads the benchmark harness at the commit the results were published under. It reports what reproduces, what doesn't, and what could make the comparisons more informative.
 
