@@ -1,0 +1,4 @@
+# Versions the audit was run with (Python 3.13). Newer versions are likely fine; tiktoken must provide o200k_base.
+tiktoken==0.14.0
+beautifulsoup4==4.15.0
+lxml==6.1.3

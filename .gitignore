@@ -1,0 +1,6 @@
+# Everything reproduce.sh downloads or clones (not part of the repository)
+/sources/
+# Python
+__pycache__/
+*.pyc
+.venv/

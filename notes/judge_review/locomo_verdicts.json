@@ -1,0 +1,306 @@
+{
+ "reviewer": "Audit author (manual read of question, gold answer/rubric, response and judge output)",
+ "method": "Pass requires the gold answer's content to be present and not contradicted (for list answers, clearly more than half the listed items); extra relevant detail is not penalised. Gold evidence turns from the LoCoMo dataset were read alongside each item.",
+ "items": {
+  "LC-conv-26-56": {
+   "judge": true,
+   "agree": false,
+   "mine": false,
+   "note": "Gold: 'Rainbow flag, transgender symbol'. Response lists eight 'symbols' (necklace, bowl, rainbow flag, eagle, blue, pride parades, paintings, a song) and never mentions the transgender symbol. Judge's own reasoning concedes 'it does not mention the transgender symbol directly' and passes it for 'overall richness'. Lenient."
+  },
+  "LC-conv-26-70": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": "BORDERLINE but defensible: both gold events are present, inside a list of eight events most of which are not transgender-specific."
+  },
+  "LC-conv-26-78": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-26-138": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": ""
+  },
+  "LC-conv-30-22": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-30-46": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-30-64": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-41-54": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-41-57": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": "BORDERLINE but defensible: three of four gold causes present (toy drive missing); judge failed it. Consistent with a strict reading, but inconsistent with the passes on LC-conv-26-56 and LC-conv-48-155."
+  },
+  "LC-conv-41-71": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-41-103": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-41-105": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-41-125": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-41-131": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-41-139": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-42-11": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-42-86": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-42-94": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": ""
+  },
+  "LC-conv-42-126": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-42-132": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-42-161": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-43-41": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": "BORDERLINE but defensible: gold 'fantasy stories with plot twists'; response says fantasy fiction without the plot-twist detail; judge passed it."
+  },
+  "LC-conv-43-56": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": ""
+  },
+  "LC-conv-43-78": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-43-92": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-43-115": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-43-165": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": "BORDERLINE but defensible: question names the wrong person; response corrects it and says the book title is not given; judge failed it."
+  },
+  "LC-conv-44-50": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-44-60": {
+   "judge": false,
+   "agree": false,
+   "mine": true,
+   "note": "Gold: 3. Response: 'Andrew has 3 dogs' (Toby, Buddy, Scout). Judge failed it, saying 3 'overclaims' because the supplied evidence shows only 2 adoptions. The judge overrode a correct answer. Strict/wrong, against Honcho."
+  },
+  "LC-conv-44-109": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-47-19": {
+   "judge": true,
+   "agree": false,
+   "mine": false,
+   "note": "Gold: 'Most likely yes'. Response: 'there's no clear evidence that James was feeling lonely ... the evidence suggests the opposite'. The response contradicts the gold answer; judge passed it, calling the gold 'somewhat simplistic'. Lenient (gold overridden)."
+  },
+  "LC-conv-47-48": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": "BORDERLINE but defensible: response gives the planned date (September 11, 2022) but says it cannot confirm they attended; judge passed it."
+  },
+  "LC-conv-47-74": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-48-14": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-48-71": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": "BORDERLINE but defensible: gold 'last week of August 2023'; response 'Friday, September 1, 2023'; judge failed it."
+  },
+  "LC-conv-48-95": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-48-100": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-48-108": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-48-155": {
+   "judge": true,
+   "agree": false,
+   "mine": false,
+   "note": "Gold: yoga, meditation, walks, mindfulness. Response has yoga and meditation only (no walks, no mindfulness) among many unrelated habits; judge says it 'includes the key habits mentioned in the gold answer'. Lenient."
+  },
+  "LC-conv-48-168": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-49-1": {
+   "judge": false,
+   "agree": false,
+   "mine": true,
+   "note": "Gold: old Prius and new Prius. Response lists both, then adds a knee injury, his son's ankle and a bike fall. Judge failed it for the unrelated additions, contrary to its own prompt ('If the gold answer appears within the synthesized answer, you MUST mark the answer as SUFFICIENT'). Strict, against Honcho."
+  },
+  "LC-conv-49-17": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-49-32": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-49-50": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": "BORDERLINE but defensible: 8 of 10 gold hobbies present (no biking, no camping) plus extras; judge passed it."
+  },
+  "LC-conv-49-56": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-49-104": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-49-131": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-50-94": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-50-100": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LC-conv-50-118": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  }
+ }
+}

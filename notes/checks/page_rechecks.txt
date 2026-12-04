@@ -1,0 +1,33 @@
+# curl -sS -I https://evals.honcho.dev/  (run 2026-12-01 UTC)
+HTTP/2 301 
+date: Tue, 01 Dec 2026 05:47:31 GMT
+location: https://honcho.dev/evals/
+
+# sha256 of https://honcho.dev/evals/ fetched again at the end of the audit vs the saved copy
+1babd7aeba0b5c43a0d0ee40f4efaab5960d3813f32278bec55b04ba447c8c74  -
+1babd7aeba0b5c43a0d0ee40f4efaab5960d3813f32278bec55b04ba447c8c74  sources/web/honcho.dev_evals.html
+
+# sha256 of the page's JS bundle, live vs saved
+3fcd0157d1dc60fde1338918382addcbf22f028544184328c99d652c791da116  -
+3fcd0157d1dc60fde1338918382addcbf22f028544184328c99d652c791da116  sources/web/evals_assets_index.js
+
+# checked again at 2026-12-01T07:36:27Z, after the final verification pass: live page, live bundle and the blog's llms.txt
+# all still have the same sha256 as the saved copies
+1babd7aeba0b5c43a0d0ee40f4efaab5960d3813f32278bec55b04ba447c8c74  https://honcho.dev/evals/
+3fcd0157d1dc60fde1338918382addcbf22f028544184328c99d652c791da116  https://honcho.dev/evals/assets/index-CSttycoG.js
+27d17a79d10ded1a78ea699740734c820ae436f6806bb7db90971830b3128635  https://blog.plasticlabs.ai/research/Benchmarking-Honcho/llms.txt
+
+# checked again on 2026-12-04 (fresh download of each Plastic Labs page vs the audited version recorded in notes/web_sources.tsv)
+# evals page, its JavaScript bundle, both blog posts (HTML and llms.txt): byte-identical to the audited versions
+# homepage: footer differs (scrambled contact-email link; two new comparison links "RAG" and "Markdown files");
+#   lines 201-206 of the text extract, the only lines the audit cites ("60-90% Token savings"), are unchanged
+# archive.org (Wayback availability API, 2026-12-04): closest captures
+#   https://honcho.dev/evals/                                   20261130081256
+#   https://honcho.dev/evals/assets/index-CSttycoG.js           20261130081256  (same bundle file name as the audited copy)
+#   https://honcho.dev/                                         20261203192253
+#   https://blog.plasticlabs.ai/research/Benchmarking-Honcho    20260505214155
+#   .../Benchmarking-Honcho/llms.txt                            20260216150610
+#   https://blog.plasticlabs.ai/research/Introducing-Neuromancer-XR           20260425095043
+#   .../Introducing-Neuromancer-XR/llms.txt                     20260414031644
+#   https://honcho.dev/evals/scores/new/                        no capture
+#   The captures could not be downloaded from the audit environment, so they were not compared with the audited versions.

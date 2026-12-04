@@ -1,0 +1,502 @@
+[
+ {
+  "id": "LM-dccbc061",
+  "question_type": "single-session-user",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 19:10] What was my previous stance on spirituality?",
+  "gold": "A staunch atheist",
+  "response": "Based on the observations in your memory, your **previous stance on spirituality** (as of late May 2023) was:\n\nYou **used to be a staunch atheist**, but as of May 24, 2023, you had begun **exploring other possibilities regarding spirituality**. \n\nThis shift included:\n- Reading extensively about **Buddhism**\n- Developing keen interest in **synchronicity** and its connection to consciousness and spirituality\n- Exploring the **Baha'i faith** (its beliefs, practices, and approach to social issues)\n- Becoming excited about using **meditation and intentional practices** to \"tune in\" to the quantum realm and attract synchronicities\n- Exploring scientific frameworks like the **Orch-OR theory** to understand how consciousness might connect to the universe\n- Investigating concepts like **Synchronicity Walking** as active meditation\n\nSo in essence: you had moved from a position of atheism to an exploratory, open-minded stance toward spirituality\u2014particularly interested in the intersection of consciousness, quantum theory, and spiritual practice.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-8550ddae",
+  "question_type": "single-session-user",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 23:51] What type of cocktail recipe did I try last weekend?",
+  "gold": "lavender gin fizz",
+  "response": "Looking at the observations provided and your query date of May 30, 2023, I need to identify what you tried \"last weekend\" (which would be May 27-28, 2023).\n\nBased on the prefetched observations, the most relevant information is:\n\n**You tried a lavender gin fizz recipe the weekend before May 22, 2023.**\n\nHowever, this observation is dated May 22 and refers to the weekend *before* that date, which would be around May 13-14, 2023 \u2014 not last weekend from your query date of May 30.\n\nLooking at the observations closer to your query date (May 28-30), I see you were:\n- Looking for new cocktail recipes (May 28)\n- Interested in the Smokey Mango Mule (May 28)\n- Excited about trying Citrus Sunrise and Triple Citrus Collins cocktails (May 28)\n- Planning a dinner party for the weekend of May 29 or shortly thereafter\n\nThe observations don't explicitly state what you *actually tried* during the last weekend before May 30. They show what you were *interested in* and *planning to try*, but not necessarily what you completed.\n\n**I don't have a clear record of what cocktail recipe you actually tried last weekend (May 27-28, 2023).** Would you like to tell me what you made, or should I search for more specific details in your conversation history?",
+  "judge_passed": false,
+  "judge_raw": "No."
+ },
+ {
+  "id": "LM-ccb36322",
+  "question_type": "single-session-user",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 23:26] What is the name of the music streaming service have I been using lately?",
+  "gold": "Spotify",
+  "response": "Based on the observations, the music streaming service you've been using lately is **Spotify**.\n\nAccording to the information from May 20, 2023, you've been listening to Arctic Monkeys and The Neighbourhood songs a lot on Spotify recently.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-8a137a7f",
+  "question_type": "single-session-user",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 14:18] What type of bulb did I replace in my bedside lamp?",
+  "gold": "Philips LED bulb",
+  "response": "I found a relevant observation about your bedside lamp! According to the records from May 22, 2023, you have a **Philips LED bulb** in your bedside lamp. The observation also notes that you like the warm tone it provides.\n\nHowever, I should clarify: the observation indicates this is what you *have* in the lamp as of May 22, but your query asks what you *replaced*. The available information shows the Philips LED bulb was in place on May 22, but I don't have specific details about what bulb type you replaced it with or when exactly that replacement happened. \n\nIs the Philips LED bulb the one you recently replaced, or are you asking about a different replacement that occurred on or around May 30?",
+  "judge_passed": false,
+  "judge_raw": "No."
+ },
+ {
+  "id": "LM-c19f7a0b",
+  "question_type": "single-session-user",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 22:19] What time do I usually get home from work on weeknights?",
+  "gold": "6:30 pm",
+  "response": "Based on the observations in my memory, **you usually get home from work around 6:30 PM on weeknights (weekdays)**.\n\nThis was documented on May 23rd, and you mentioned you typically have about an hour to spare between getting home and starting dinner.",
+  "judge_passed": true,
+  "judge_raw": "Yes"
+ },
+ {
+  "id": "LM-6d550036",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 23:32] How many projects have I led or am currently leading?",
+  "gold": "2",
+  "response": "Based on my search of your memory, I can identify **4 projects you've led or are currently leading** as of May 30, 2023:\n\n1. **Current: New Product Feature Launch** (tech team of 5 engineers) - You're currently leading a team of five engineers and creating a project timeline for this new product feature launch, which you were planning to launch in June.\n\n2. **Current: Data Mining Class Project** (solo) - You're working on a solo project for your Data Mining class, analyzing customer purchase data using feature engineering and planning to present your findings.\n\n3. **Past: High-Priority Project** (completed ~2 months before May 28) - You completed a high-priority project that led to a significant increase in company revenue. You were promoted to senior software engineer three months before May 28, around the same time you started leading your current team.\n\n4. **Past: Marketing Research Class Project** - You led the data analysis team for your Marketing Research class project, which involved comprehensive market analysis and creating reports and presentations.\n\nAdditionally, you're **involved with** (though the leadership role is less clear):\n- **Ethereum M\u00e9xico Community Team** - You're involved with organizing Web3/Ethereum community events in Mexico, having successfully hosted 3 events in 3 different cities during \"The Merge\" and are working on organizing larger events after completing a grant project.\n\nThe four clearly-led projects above are the most direct matches to your question about projects you've led or are currently leading.",
+  "judge_passed": false,
+  "judge_raw": "No."
+ },
+ {
+  "id": "LM-gpt4_59c863d7",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 20:57] How many model kits have I worked on or bought?",
+  "gold": "I have worked on or bought five model kits. The scales of the models are: Revell F-15 Eagle (scale not mentioned), Tamiya 1/48 scale Spitfire Mk.V, 1/16 scale German Tiger I tank, 1/72 scale B-29 bomber, and 1/24 scale '69 Camaro.",
+  "response": "Based on my search through your conversation history, here are the model kits you've worked on or bought:\n\n**Model Kits You've Acquired:**\n1. **1/72 scale B-29 bomber** - purchased at a model show last weekend (mid-May 2023)\n2. **1/24 scale '69 Camaro** - purchased at a model show last weekend (mid-May 2023)\n3. **Revell F-15 Eagle** - picked up on a whim in late April 2023\n4. **Tamiya 1/48 scale Spitfire Mk.V** - finished by May 30, 2023\n5. **1/16 scale German Tiger I tank** - started working on a diorama with this by May 29, 2023\n\n**Total: 5 model kits**\n\nYou've finished working on the Revell F-15 Eagle and the Tamiya Spitfire Mk.V. You're currently planning to work on or are planning to work on the 1/72 scale B-29 bomber (with photo-etching and wire details), the 1/24 scale '69 Camaro (with wire details), and the German Tiger I tank diorama.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-gpt4_d84a3211",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/05/05 (Fri) 23:56] How much total money have I spent on bike-related expenses since the start of the year?",
+  "gold": "$185",
+  "response": "Based on my search of your conversation history, I found specific bike-related expenses you've mentioned in 2023:\n\n**Your bike expenses since the start of 2023:**\n\n1. **Bike chain replacement** (April 20, 2023): $25\n2. **Bike lights** (April 20, 2023): $40\n\n**Total: $65**\n\nThese are the only two specific monetary amounts for bike-related expenses that you've explicitly mentioned in our conversations since January 1, 2023. Both purchases were made during your bike tune-up visit on April 20th, when the mechanic replaced your chain (due to stuck gears) and installed the new lights.",
+  "judge_passed": false,
+  "judge_raw": "No."
+ },
+ {
+  "id": "LM-36b9f61e",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 22:52] What is the total amount I spent on luxury items in the past few months?",
+  "gold": "$2,500",
+  "response": "Based on my search of your expense tracking conversations and memory, here are the **specific luxury purchases I found with amounts**:\n\n1. **Gucci handbag** - $1,200 (mentioned May 25, 2023)\n2. **Luxury evening gown for a wedding** - $800 (mentioned May 24, 2023)\n3. **Leather boots from a high-end Italian designer** - $500 (mentioned May 28, 2023)\n\n**Total: $2,500**\n\nThese are the three luxury purchases with specific dollar amounts captured in our conversation history over the past few months leading up to May 30th. You mentioned these were spread across different occasions\u2014the handbag and boots appear to be more discretionary purchases, while the evening gown was specifically for a wedding where you felt you needed to make a good impression.\n\nI also noted you've been considering splurging on a high-end ergonomic chair (mentioned May 27), but that purchase wasn't finalized with an amount, so I didn't include it in the total.\n\nIs there anything else you've purchased that I might have missed, or would you like help tracking going forward to better understand your spending patterns?",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-88432d0a",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 23:45] How many times did I bake something in the past two weeks?",
+  "gold": "4",
+  "response": "Based on my search of the conversation history, here are all the baking instances I found in the two weeks before May 30, 2023 (May 16-29):\n\n1. **Tuesday, May 16** - Sourdough bread (attempted, came out dense and heavy)\n2. **Thursday, May 18** - Batch of cookies (convection setting, turned out perfectly crispy)\n3. **Saturday, May 20** - Whole wheat baguette\n4. **Tuesday, May 23** - Sourdough bread with starter (came out dense and heavy)\n5. **Thursday, May 25** - Cookies (convection setting, results were amazing)\n6. **Last weekend (May 27-28)** - Chocolate cake for sister's birthday party (turned out amazing)\n\n**Total: 6 times** you baked something in the past two weeks.",
+  "judge_passed": false,
+  "judge_raw": "No."
+ },
+ {
+  "id": "LM-2ce6a0f2",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/03/08 (Wed) 23:27] How many different art-related events did I attend in the past month?",
+  "gold": "4",
+  "response": "Based on the prefetched observations and messages I found, in the past month (from approximately February 8 through March 8, 2023), you attended **3 different art-related events**:\n\n1. **\"Women in Art\" exhibition** (February 10, 2023) - where you saw works by local artist Rachel Lee\n2. **\"Art Afternoon\" event at the Children's Museum** (February 17, 2023) - where you volunteered\n3. **Lecture on \"The Evolution of Street Art\" at the Art Gallery** (March 3, 2023) - where you saw stencil art work\n\nAdditionally, you attended a **guided tour at the History Museum on February 24, 2023**, though this focused on ancient history and art rather than being primarily art-focused.\n\nSo the answer is **3 art-related events** (or 4 if you count the History Museum guided tour, though that appears to have been more history-focused than art-focused).",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-10d9b85a",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/05/01 (Mon) 23:15] How many days did I spend attending workshops, lectures, and conferences in April?",
+  "gold": "3 days",
+  "response": "Perfect. Based on my comprehensive search, I found no conferences mentioned in April. Here's what I found:\n\n## Events in April:\n\n1. **Workshop**: April 17-18 (2-day workshop on machine learning topics including supervised learning, deep learning, and standardization/normalization) = **2 days**\n\n2. **Lecture**: April 10 (lecture on sustainable development at the public library) = **1 day**\n\n**Total: 3 days** attending workshops, lectures, and conferences in April.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-2b8f3739",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/06/01 (Thu) 23:37] What is the total amount of money I earned from selling my products at the markets?",
+  "gold": "$495",
+  "response": "Based on the information I found in your conversation history, here's the total amount of money you earned from selling your products at the markets:\n\n**Market Sales Earnings:**\n\n1. **Fresh organic herbs** (May 15, 2023, Farmers' Market): $120\n2. **Homemade jam** (May 29, 2023, Homemade and Handmade Market): $225\n3. **Potted herb plants** (June 1, 2023, Summer Solstice Market): $150 (20 plants \u00d7 $7.50 each)\n\n**Total: $495**",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-80ec1f4f_abs",
+  "question_type": "multi-session",
+  "abstention": true,
+  "question": "[2023/03/03 (Fri) 23:44] How many different museums or galleries did I visit in December?",
+  "gold": "0. You did not mention visitng any museum in December",
+  "response": "Based on my search of the available conversation history and memory, **I don't have any information about museum or gallery visits you made in December**. \n\nThe records I found show visits in other months:\n- January 2023: Modern Art Museum (workshop)\n- February 2023: The Art Cube (February 15) and Natural History Museum (February 8)\n- March 2023: References to recent visits\n\nBut there are no mentions of any December visits to museums or galleries in the conversation history. It's possible this happened before the conversation started, or these visits simply weren't discussed.",
+  "judge_passed": true,
+  "judge_raw": "Yes"
+ },
+ {
+  "id": "LM-60bf93ed_abs",
+  "question_type": "multi-session",
+  "abstention": true,
+  "question": "[2023/01/24 (Tue) 23:58] How many days did it take for my iPad case to arrive after I bought it?",
+  "gold": "The information provided is not enough. You did not mention buying an iPad case.",
+  "response": "I don't have any information about an iPad case purchase in my memory. My search didn't return any records of you buying an iPad case or receiving one. \n\nThe observations and messages I found included information about other items you've purchased (like a laptop backpack, laptop sleeve, gardening tools, etc.), but nothing specifically about an iPad case.\n\nCould you provide more details about when you purchased the iPad case, or where you bought it from? That might help me search for the right information.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-b6025781",
+  "question_type": "single-session-preference",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 21:41] I'm planning my meal prep next week, any suggestions for new recipes?",
+  "gold": "The user would prefer responses that suggest healthy meal prep recipes, especially those that incorporate quinoa and roasted vegetables, and offer variations in protein sources. They might appreciate suggestions that build upon their existing preferences, such as new twists on chicken Caesar salads or turkey and avocado wraps. The user may not prefer responses that suggest unhealthy or high-calorie meal prep options, or those that deviate significantly from their established healthy eating habits.",
+  "response": "I can see you've been planning some great meal prep! Based on your recent interests, here are some suggestions for next week:\n\n**Building on what you've already planned:**\n- You mentioned wanting to use fresh rosemary \u2014 consider incorporating it into a quinoa-based dish, or use it to season proteins you pair with your roasted vegetables\n- Since you've been exploring Mexican-inspired flavors (chicken fajitas, sweet potato fries with chipotle ranch), you could extend that theme with something like a cilantro-lime rice bowl or a spiced black bean & sweet potato hash\n\n**New directions based on your interests:**\n- **Lentil-based meals**: You requested a lentil bolognese recipe recently and wanted side suggestions \u2014 you could prep a couple of lentil-based bowls as a protein-packed alternative to the bolognese\n- **Matcha elements**: You were interested in matcha-flavored snacks \u2014 while that's unconventional for meal prep, you could incorporate matcha into energy balls or breakfast items for the week\n- **Regional inspiration**: Given your recent fascination with Colombian cuisine, you might enjoy prepping a Colombian-inspired dish \u2014 perhaps ajiaco (a hearty potato & chicken soup) or a rice & bean base with different proteins to mix throughout the week\n\n**Quick wins for variety:**\n- Homemade granola (you were already planning this!) \u2014 great for breakfasts and snacking\n- A protein + quinoa + roasted vegetable combo you mentioned wanting \u2014 prep the components separately so you can mix and match throughout the week\n\nDo any of these directions appeal to you? I can help you find specific recipes if you'd like to go deeper on any of them.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-a11281a2",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 23:16] What was the approximate increase in Instagram followers I experienced in two weeks?",
+  "gold": "100",
+  "response": "Looking at the observations provided, I can see the key data points needed to answer your question:\n\n- **Starting point**: 250 followers at the start of 2023\n- **After two weeks of regular posting**: 350 followers as of May 23, 2023\n\nThis gives us the approximate increase over two weeks:\n\n**350 - 250 = 100 followers**\n\nSo you experienced an approximate increase of **100 Instagram followers** during that two-week period.\n\nHowever, I should note that the observation states you \"started the year 2023 with 250 followers\" and then reached \"around 350 followers after two weeks of posting regularly\" as of May 23. If you're asking about a different two-week period closer to May 30, I would need to search for more recent follower counts to give you a more precise answer for that specific timeframe.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-9aaed6a3",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 23:17] How much cashback did I earn at SaveMart last Thursday?",
+  "gold": "$0.75",
+  "response": "I can calculate this based on the information available.\n\nFrom the observations provided:\n- **Spend at SaveMart last Thursday (May 18, 2023)**: $75 on groceries\n- **SaveMart cashback rate**: 1% on all purchases\n\n**Cashback earned**: $75 \u00d7 1% = **$0.75**\n\nSo you earned 75 cents in cashback from your $75 grocery purchase at SaveMart last Thursday.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-9ee3ecd6",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 21:46] How many points do I need to earn to redeem a free skincare product at Sephora?",
+  "gold": "100",
+  "response": "Based on the observations in your memory, **you need 300 points total to redeem a free skincare product at Sephora**.\n\nAs of May 21, 2023, you had earned 200 points, which means you were 100 points away from reaching that redemption threshold at that time.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-bb7c3b45",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 23:31] How much did I save on the Jimmy Choo heels?",
+  "gold": "$300",
+  "response": "Based on the observations provided, I can answer your question:\n\nYou paid **$200** for the Jimmy Choo heels, and they originally retailed for **$500**.\n\n**You saved $300** on the Jimmy Choo heels (a 60% discount). This was because you purchased them at an outlet mall, which explains the significant savings on this designer item.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-efc3f7c2",
+  "question_type": "multi-session",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 16:24] How much earlier do I wake up on Fridays compared to other weekdays?",
+  "gold": "30 minutes",
+  "response": "Based on the information I found, I need to clarify that there's a **contradiction** in what you've stated:\n\n**On May 24, 2023**, you said you usually wake up at **6:30 AM on weekdays** (Monday to Friday).\n\n**On May 29, 2023** (the most recent reference), you stated that you wake up at **6:00 AM on Fridays** to \"get a head start.\"\n\nHowever, there's also a **May 27 entry** where you mentioned you've been waking up at **7:30 AM every day**.\n\nSo I have conflicting information:\n1. Your finalized weekday routine (May 24): 6:30 AM wake-up\n2. Friday wake-up (May 29): 6:00 AM \n3. Current wake-up time (May 27): 7:30 AM every day\n\n**Which of these is your current reality?** Once you clarify which wake times are actually accurate right now, I can calculate how much earlier you wake on Fridays compared to other weekdays.",
+  "judge_passed": false,
+  "judge_raw": "No."
+ },
+ {
+  "id": "LM-09ba9854_abs",
+  "question_type": "multi-session",
+  "abstention": true,
+  "question": "[2023/05/30 (Tue) 22:56] How much will I save by taking the bus from the airport to my hotel instead of a taxi?",
+  "gold": "The information provided is not enough. You did not mention how much will the bus take.",
+  "response": "Based on the information I found, here's the comparison:\n\n**Taxi from Narita Airport to Shinjuku:** Around **$60** (or \u00a56,600-7,000)\n\n**Airport Limousine Bus from Narita Airport to Shinjuku:** Around **$29** (or \u00a53,200)\n\n**Your savings: Approximately $31** by taking the bus instead of a taxi.\n\nThe bus is a convenient option that takes about 60-90 minutes depending on traffic. It's door-to-door service to your hotel area, and you wouldn't have to worry about transfers or navigating the train system with your luggage\u2014which is an important consideration since you mentioned having a lot of luggage.",
+  "judge_passed": false,
+  "judge_raw": "No."
+ },
+ {
+  "id": "LM-af082822",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2022/12/01 (Thu) 21:26] How many weeks ago did I attend the friends and family sale at Nordstrom?",
+  "gold": "2",
+  "response": "Based on the prefetched observations, I can answer your question directly:\n\nYou attended the friends and family sale at Nordstrom on **November 17, 2022**.\n\nGiven that today is December 1, 2022, that was **2 weeks ago** (14 days).",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-2ebe6c90",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/05/01 (Mon) 21:05] How many days did it take me to finish 'The Nightingale' by Kristin Hannah?",
+  "gold": "21 days. 22 days (including the last day) is also acceptable.",
+  "response": "Based on the observations provided, I can calculate this for you:\n\n**You took 22 days to finish \"The Nightingale\" by Kristin Hannah.**\n\nYou started reading it on **January 10, 2023** and finished on **January 31, 2023**, which is a span of 22 days.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-gpt4_98f46fc6",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/05/01 (Mon) 12:15] Which event did I participate in first, the charity gala or the charity bake sale?",
+  "gold": "I participated in the charity bake sale first.",
+  "response": "Based on the observations provided, **the charity bake sale came first**.\n\nHere's the timeline:\n\n1. **Charity bake sale**: March 15, 2023 - You were helping organize it at your office\n2. **Charity gala**: March 28, 2023 - You were planning to mention your attendance that evening\n\nSo the bake sale occurred 13 days before the gala.",
+  "judge_passed": true,
+  "judge_raw": "Yes"
+ },
+ {
+  "id": "LM-gpt4_b0863698",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/03/26 (Sun) 04:13] How many days ago did I participate in the 5K charity run?",
+  "gold": "7 days ago. 8 days (including the last day) is also acceptable.",
+  "response": "Looking at the observations provided, I can see that you **completed a 5K charity run on March 19, 2023**.\n\nSince you're asking this question on March 26, 2023, that was **7 days ago**.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-gpt4_e414231e",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/04/10 (Mon) 20:29] How many days passed between the day I fixed my mountain bike and the day I decided to upgrade my road bike's pedals?",
+  "gold": "4 days. 5 days (including the last day) is also acceptable.",
+  "response": "I have the information I need from the prefetched observations to answer your question.\n\nBased on the observations:\n- **Mountain bike fixed**: March 15, 2023 (replaced inner tube and cleaned the chain)\n- **Road bike pedal upgrade decided**: March 19, 2023 (decided to upgrade to Shimano Ultegra clipless pedals)\n\nThe time between these two dates is **4 days**.",
+  "judge_passed": true,
+  "judge_raw": "Yes"
+ },
+ {
+  "id": "LM-gpt4_7bc6cf22",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/04/01 (Sat) 08:36] How many days ago did I read the March 15th issue of The New Yorker?",
+  "gold": "12 days ago. 13 days (including the last day) is also acceptable.",
+  "response": "Looking at the query and the prefetched observations:\n\nThe query asks: **How many days ago did I read the March 15th issue of The New Yorker?** (as of April 1, 2023, 08:36)\n\nFrom the explicit observations, I found:\n- **user was reading the March 15th issue of The New Yorker on March 20, 2023.**\n\nCalculating the days between March 20, 2023 and April 1, 2023 (08:36):\n- March 20 to March 31 = 11 days\n- March 31 to April 1 = 1 day\n- **Total: 12 days**\n\n**Answer: You read the March 15th issue of The New Yorker 12 days ago** (on March 20, 2023).",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-gpt4_468eb064",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/04/18 (Tue) 16:50] Who did I meet with during the lunch last Tuesday?",
+  "gold": "Emma",
+  "response": "I need to clarify the timing here. You're asking about \"last Tuesday\" from April 18, 2023, which would be April 11, 2023.\n\nLooking at the observations provided, I can see that:\n\n**On April 11, 2023, you met with Emma for lunch.** The observation states \"user is meeting Emma, a freelance writer, for lunch today (April 11, 2023).\"\n\nEmma is identified as a freelance writer. You also have prior history with Emma - she was one of the friends (along with Ryan) who accompanied you to Universal Studios three weeks before April 11.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-4dfccbf8",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/04/01 (Sat) 16:08] What did I do with Rachel on the Wednesday two months ago?",
+  "gold": "I started taking ukulele lessons with Rachel.",
+  "response": "I need to find what you did with Rachel on Wednesday, two months before April 1, 2023.\n\nTwo months before April 1, 2023 would be **February 1, 2023**. The Wednesday in that timeframe would be **February 1, 2023** (which was a Wednesday).\n\nLooking at the prefetched observations, I can see:\n\n**[2023-02-01 14:38:00] user started taking ukulele lessons with their friend Rachel on February 1, 2023.**\n\nAdditionally: **[2023-02-01 14:38:00] Rachel has been giving the user exercises to practice for fingerpicking.**\n\nSo on Wednesday, February 1, 2023 (two months before your query date), you started taking **ukulele lessons with Rachel**. She was helping you with fingerpicking exercises.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-gpt4_2655b836",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/04/10 (Mon) 10:15] What was the first issue I had with my new car after its first service?",
+  "gold": "GPS system not functioning correctly",
+  "response": "Based on the observations provided, **the first issue you had with your new car after its first service was with the GPS system on March 22, 2023**.\n\nYour car was serviced for the first time on March 15, 2023 (and you had a great experience with that service), but about a week later on March 22, you discovered an issue with the GPS system. You took the car back to the dealership, and they replaced the entire GPS system, which is now working flawlessly.",
+  "judge_passed": true,
+  "judge_raw": "Yes"
+ },
+ {
+  "id": "LM-0bb5a684",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/01/13 (Fri) 12:09] How many days before the team meeting I was preparing for did I attend the workshop on 'Effective Communication in the Workplace'?",
+  "gold": "7 days. 8 days (including the last day) is also acceptable.",
+  "response": "Looking at the observations provided, I can identify the key dates:\n\n- **Workshop attended**: \"Effective Communication in the Workplace\" on **January 10, 2023**\n- **Team meeting**: **January 17, 2023** (the observation states \"user made a note to practice communication skills in the team meeting scheduled for January 17th, 2023\")\n\nThe time between these two dates is: **7 days**\n\nSo you attended the workshop 7 days before the team meeting you were preparing for.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-gpt4_385a5000",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/03/10 (Fri) 15:30] Which seeds were started first, the tomatoes or the marigolds?",
+  "gold": "Tomatoes",
+  "response": "Based on the observations provided, **the marigolds were started first**.\n\nThe marigold seeds were started on **March 3, 2023**, while you were growing tomatoes indoors starting from **February 20, 2023** under grow lights in your basement. \n\nWait\u2014let me reconsider: You began starting seeds indoors on February 20, which would include the tomatoes. The marigolds were specifically started on March 3. So **the tomatoes were actually started first** (February 20), about a week before the marigolds (March 3).\n\nBy March 10 when you asked this question, your marigold seeds were already germinating and your seedlings (including tomatoes) were about 2-3 inches tall.",
+  "judge_passed": true,
+  "judge_raw": "Yes"
+ },
+ {
+  "id": "LM-gpt4_6ed717ea",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/05/29 (Mon) 08:51] Which item did I purchase first, the dog bed for Max or the training pads for Luna?",
+  "gold": "Training pads for Luna",
+  "response": "Looking at the observations provided, I can see the timeline for these two purchases:\n\n- **Training pads for Luna**: Purchased about a month before May 29, 2023 (so around late April 2023)\n- **Dog bed for Max**: Acquired approximately three weeks before May 29, 2023 (so around early May 2023)\n\n**The training pads for Luna were purchased first** \u2014 roughly a month before the dog bed for Max.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-c9f37c46",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/05/20 (Sat) 00:44] How long had I been watching stand-up comedy specials regularly when I attended the open mic night at the local comedy club?",
+  "gold": "2 months",
+  "response": "I can answer this question using the observations already provided.\n\nBased on the prefetched observations, here's the timeline:\n\n1. **User's interest in stand-up comedy started** about 3 months before May 20, 2023 (when the observation was recorded) \u2014 so around **late February 2023**\n2. **User attended the open mic night** at a local comedy club in **April 2023** (last month relative to May 20)\n\nThis means that when you attended the open mic night in April 2023, you had been watching stand-up comedy specials regularly for approximately **1-2 months** (having started around late February).\n\nThe observations note that your regular watching of stand-ups began after you watched a Netflix special by John Mulaney, and by the time of the open mic in April, you were already \"really into stand-up comedy lately\" and planning to try it yourself.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-gpt4_d9af6064",
+  "question_type": "temporal-reasoning",
+  "abstention": false,
+  "question": "[2023/03/28 (Tue) 01:25] Which device did I set up first, the smart thermostat or the new router?",
+  "gold": "new router",
+  "response": "Based on the observations, **you set up the new router first**.\n\nHere are the dates:\n- **New router**: January 15, 2023\n- **Smart thermostat**: February 10, 2023\n\nSo the router came about 4 weeks before the thermostat.",
+  "judge_passed": true,
+  "judge_raw": "Yes"
+ },
+ {
+  "id": "LM-830ce83f",
+  "question_type": "knowledge-update",
+  "abstention": false,
+  "question": "[2023/06/13 (Tue) 15:15] Where did Rachel move to after her recent relocation?",
+  "gold": "the suburbs",
+  "response": "I found conflicting information about Rachel's relocation that I need to clarify:\n\n**Conflicting observations:**\n1. **Rachel moved to Chicago** (from May 24, 2023)\n2. **Rachel moved back to the suburbs** (from May 27, 2023)\n\nThese statements contradict each other. The May 27 observation is more recent and suggests she moved to \"the suburbs\" - but it doesn't specify which suburbs or which city they're near.\n\n**Which is correct?** Did Rachel move to Chicago, or did she move to the suburbs (and if so, are these the suburbs of Chicago, or somewhere else entirely)? The more recent date suggests the suburbs might be the current location, but I want to make sure I have the right information.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-e61a7584",
+  "question_type": "knowledge-update",
+  "abstention": false,
+  "question": "[2023/11/30 (Thu) 12:46] How long have I had my cat, Luna?",
+  "gold": "9 months",
+  "response": "Based on the information in my memory, as of today (November 30, 2023), **you've had Luna for about 9 months**.\n\nThis aligns with the observation from earlier today, and it makes sense given that you had her for about 6 months back in August 2023.",
+  "judge_passed": true,
+  "judge_raw": "Yes"
+ },
+ {
+  "id": "LM-a2f3aa27",
+  "question_type": "knowledge-update",
+  "abstention": false,
+  "question": "[2023/06/15 (Thu) 23:26] How many followers do I have on Instagram now?",
+  "gold": "1300",
+  "response": "Based on the information I found, I don't have a current follower count for June 15, 2023. The most recent data I have is from May 25, 2023, which shows you had **1250 followers** on Instagram, with an estimate that it was close to **1300** around that same time.\n\nSince your query is dated June 15, 2023 (about 3 weeks later), your follower count has likely grown from that point, but I don't have the exact current number recorded in my memory. You'd need to check your Instagram directly to see your current follower count as of June 15.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-ba61f0b9",
+  "question_type": "knowledge-update",
+  "abstention": false,
+  "question": "[2023/08/03 (Thu) 06:02] How many women are on the team led by my former manager Rachel?",
+  "gold": "6",
+  "response": "Based on the observations provided, I can give you a direct answer:\n\n**As of July 20, 2023, there are 6 women on Rachel's team** (out of 10 people total).\n\nThis is the most recent information in the memory system. For context, when you caught up with Rachel on January 18, 2023, her team of 10 had 5 women (50%), but by July 20, the team composition had changed to include 6 women.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-42ec0761",
+  "question_type": "knowledge-update",
+  "abstention": false,
+  "question": "[2023/08/31 (Thu) 00:39] Do I have a spare screwdriver for opening up my laptop?",
+  "gold": "Yes",
+  "response": "Based on the observations in your memory, **yes, you do have a spare screwdriver available**.\n\nHere's the timeline of events:\n\n- **August 11**: You realized you'd misplaced the small screwdriver needed for your laptop and planned to pick one up at an electronics store.\n- **August 15**: You mentioned that you found/picked up a spare screwdriver when organizing your computer desk a while back.\n\nSo by August 15th, you had confirmed you have a spare screwdriver on hand. Since your current query is dated August 31st, that spare screwdriver should still be available for opening up your laptop.",
+  "judge_passed": true,
+  "judge_raw": "Yes"
+ },
+ {
+  "id": "LM-0ddfec37_abs",
+  "question_type": "knowledge-update",
+  "abstention": true,
+  "question": "[2023/06/07 (Wed) 08:31] How many autographed football have I added to my collection in the first three months of collection?",
+  "gold": "The information provided is not enough. You mentioned collecting autographed baseball but not football.",
+  "response": "Based on my search, I found information about your autographed **baseballs**, but I did not find any information about autographed **footballs** in your collection.\n\nAccording to the records, as of May 20, 2023:\n- You started collecting autographed baseballs **three months prior** (around mid-February 2023)\n- You had **15 autographed baseballs** in your collection by May 20, 2023\n- You added **20 autographed baseballs** in the past few months (mentioned May 22, 2023)\n\nHowever, **there is no mention of autographed footballs** in the available conversation history or observations. The search found no messages or data about footballs being added to your collection.\n\nCould you clarify if you meant autographed **baseballs** instead of footballs, or would you like me to search for additional information about footballs?",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-f523d9fe",
+  "question_type": "single-session-assistant",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 22:00] I wanted to check back on our previous conversation about Netflix. I mentioned that I wanted to be able to access all seasons of old shows? Do you remember what show I used as an example, the one that only had the last season available?",
+  "gold": "Doc Martin",
+  "response": "Perfect! I found it. The show you used as an example was **\"Doc Martin.\"** You mentioned that Netflix took it down after a while, and now you only have access to the last season of that show. That's what prompted your suggestion that Netflix should keep all seasons of old shows available for subscribers.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-cc539528",
+  "question_type": "single-session-assistant",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 19:20] I wanted to follow up on our previous conversation about front-end and back-end development. Can you remind me of the specific back-end programming languages you recommended I learn?",
+  "gold": "I recommended learning Ruby, Python, or PHP as a back-end programming language.",
+  "response": "Based on the previous conversation from May 26th, I recommended three back-end programming languages for you to learn:\n\n1. **Ruby**\n2. **Python**\n3. **PHP**\n\nThe advice was to focus on learning these once you've grasped the front-end development basics (HTML, CSS, and JavaScript).\n\nAdditionally, I recommended specific resources and frameworks for deepening your back-end skills:\n- **Python**: Udacity courses covering Python, SQL, and frameworks like Flask and Django\n- **Java**: Coursera courses on Java and frameworks like Spring and Hibernate\n- **Node.js**: NodeSchool for interactive workshops on Node.js development\n\nThe recommendation was to start with the basics and then build projects that incorporate both front-end and back-end development to gain real-world experience as you work toward becoming a full-stack developer.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-1d4da289",
+  "question_type": "single-session-assistant",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 20:26] I was thinking about our previous conversation about data privacy and security. You mentioned that companies use two-factor authentication to enhance security. Can you remind me what kind of two-factor authentication methods you were referring to?",
+  "gold": "I mentioned biometric authentication or one-time passwords (OTP) as examples of two-factor authentication methods.",
+  "response": "Based on the observations from our previous conversation on May 23rd, when I discussed two-factor authentication methods with you, I mentioned two specific types:\n\n1. **Biometric authentication** - such as fingerprint or facial recognition\n2. **One-time passwords (OTP)** - temporary codes generated for single-use verification\n\nThese were presented as examples of security measures that companies are implementing to enhance data security while keeping the process relatively efficient for users. The conversation emphasized how these methods, while adding an extra step, are well worth the inconvenience for the protection they provide against cybercriminals and identity theft.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-1568498a",
+  "question_type": "single-session-assistant",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 23:35] I'm looking back at our previous chess game and I was wondering, what was the move you made after 27. Kg2 Bd5+?",
+  "gold": "28. Kg3",
+  "response": "Looking at the observations provided, I found that after you played **27... Bd5+**, I suggested the move **28. Kg3** on May 21, 2023.\n\nSo the answer to your question is: **28. Kg3** was the move I made in response to your 27... Bd5+.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-e3fc4d6e",
+  "question_type": "single-session-assistant",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 22:22] I wanted to follow up on our previous conversation about the fusion breakthrough at Lawrence Livermore National Laboratory. Can you remind me who is the President's Chief Advisor for Science and Technology mentioned in the article?",
+  "gold": "Dr. Arati Prabhakar",
+  "response": "Perfect! I found the answer in the conversation. Based on the article you discussed on May 26, 2023, **Dr. Arati Prabhakar** is the President's Chief Advisor for Science and Technology who was mentioned in the fusion breakthrough article. \n\nThe article quoted her as saying: \"We have had a theoretical understanding of fusion for over a century, but the journey from knowing to doing can be long and arduous. Today's milestone shows what we can do with perseverance.\"",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-b759caee",
+  "question_type": "single-session-assistant",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 23:50] I was looking back at our previous conversation about buying unique engagement rings directly from designers. Can you remind me of the Instagram handle of the UK-based designer who works with unusual gemstones?",
+  "gold": "@jessica_poole_jewellery",
+  "response": "Based on the prefetched observations, the UK-based designer who works with unusual gemstones is **Jessica Poole**, and her Instagram handle is **@jessica_poole_jewellery**.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-ac031881",
+  "question_type": "single-session-assistant",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 22:54] I'm trying to recall what the designation on my jumpsuit was that helped me find the file number in the records room?",
+  "gold": "The designation on your jumpsuit was 'LIV'.",
+  "response": "Based on the observations provided, the designation on your jumpsuit was **\"LIV\"** (which you noted had a square around it). \n\nThis designation was key because LIV is the Roman numeral for 54, which helped you determine the file number you needed to search for in the records room\u2014file 54, labeled 'A' and marked 'EXPERIMENT IN PROGRESS'.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ },
+ {
+  "id": "LM-c7cf7dfd",
+  "question_type": "single-session-assistant",
+  "abstention": false,
+  "question": "[2023/05/30 (Tue) 20:59] I'm going back to our previous conversation about traditional Indian embroidery and tailoring techniques. Can you remind me of the name of that online store based in India that sells traditional Indian fabrics, threads, and embellishments?",
+  "gold": "Nostalgia",
+  "response": "Based on the observations from your previous conversation on May 29, 2023, the online store you're looking for is **Nostalgia** \u2014 an India-based store that sells traditional Indian fabrics, threads, and embellishments.",
+  "judge_passed": true,
+  "judge_raw": "Yes."
+ }
+]

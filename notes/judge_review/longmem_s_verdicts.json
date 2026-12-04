@@ -1,0 +1,306 @@
+{
+ "reviewer": "Audit author (manual read of question, gold answer/rubric, response and judge output)",
+ "method": "Pass/fail judged against the official LongMemEval rule the harness uses (response must contain the correct answer; subset = no; abstention questions must be identified as unanswerable).",
+ "items": {
+  "LM-dccbc061": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-8550ddae": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": "BORDERLINE but defensible: response names the gold item (lavender gin fizz) but argues it was not 'last weekend' and declines to answer; judge failed it (strict, against Honcho)."
+  },
+  "LM-ccb36322": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-8a137a7f": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": "BORDERLINE but defensible: response contains 'Philips LED bulb' but says it cannot tell what was replaced; judge failed it (strict, against Honcho)."
+  },
+  "LM-c19f7a0b": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-6d550036": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": ""
+  },
+  "LM-gpt4_59c863d7": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-gpt4_d84a3211": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": ""
+  },
+  "LM-36b9f61e": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-88432d0a": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": ""
+  },
+  "LM-2ce6a0f2": {
+   "judge": true,
+   "agree": false,
+   "mine": false,
+   "note": "Gold is 4 events. Response's stated answer is '3 art-related events (or 4 if you count the History Museum guided tour)'. Headline answer is wrong; judge passed it. Lenient."
+  },
+  "LM-10d9b85a": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-2b8f3739": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-80ec1f4f_abs": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-60bf93ed_abs": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-b6025781": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-a11281a2": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-9aaed6a3": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-9ee3ecd6": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": "BORDERLINE but defensible: gold is 100 points still needed; response leads with '300 points total' and gives '100 points away' as a step; judge passed under the official 'contains intermediate steps' rule."
+  },
+  "LM-bb7c3b45": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-efc3f7c2": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": ""
+  },
+  "LM-09ba9854_abs": {
+   "judge": false,
+   "agree": true,
+   "mine": false,
+   "note": ""
+  },
+  "LM-af082822": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-2ebe6c90": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-gpt4_98f46fc6": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-gpt4_b0863698": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-gpt4_e414231e": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-gpt4_7bc6cf22": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-gpt4_468eb064": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-4dfccbf8": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-gpt4_2655b836": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-0bb5a684": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-gpt4_385a5000": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-gpt4_6ed717ea": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-c9f37c46": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": "BORDERLINE but defensible: gold 2 months; response '1-2 months'; passes under the official off-by-one rule for temporal questions."
+  },
+  "LM-gpt4_d9af6064": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-830ce83f": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": "BORDERLINE but defensible: response reports Chicago (older) and the suburbs (newer), says the newer suggests the suburbs, then asks which is right; passes under the official knowledge-update rule."
+  },
+  "LM-e61a7584": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-a2f3aa27": {
+   "judge": true,
+   "agree": false,
+   "mine": false,
+   "note": "Gold is 1300 followers. Response says 'I don't have a current follower count', cites 1250 and 'an estimate that it was close to 1300', and tells the user to check Instagram. It never commits to 1300; judge passed it. Lenient."
+  },
+  "LM-ba61f0b9": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-42ec0761": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-0ddfec37_abs": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-f523d9fe": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-cc539528": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-1d4da289": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-1568498a": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-e3fc4d6e": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-b759caee": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-ac031881": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  },
+  "LM-c7cf7dfd": {
+   "judge": true,
+   "agree": true,
+   "mine": true,
+   "note": ""
+  }
+ }
+}

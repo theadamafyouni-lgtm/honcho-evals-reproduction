@@ -1,0 +1,307 @@
+{
+ "reviewer": "Audit author (manual read of question, gold answer/rubric, response and judge output)",
+ "method": "Each item's judge score checked against the rubric nuggets and the full response; 'agree' means the score is defensible under the BEAM rubric as written (0 / 0.5 / 1 per nugget). Where I disagree, 'mine' is the item score I would assign. For the four summarization items I verified the judge's quoted evidence by keyword and context lookup rather than re-deriving every nugget.",
+ "items": {
+  "BM-1-summarization-0": {
+   "judge": 0.9,
+   "agree": true,
+   "mine": 0.9,
+   "note": ""
+  },
+  "BM-1-temporal_reasoning-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-10-abstention-1": {
+   "judge": 0.0,
+   "agree": true,
+   "mine": 0.0,
+   "note": "BORDERLINE but defensible: response says it lacks the specific key points, then lists what the checklist was used for; judge gave 0.0. Similar 'abstain plus context' answers got 1.0 (BM-12-abstention-0, BM-14-abstention-1, BM-16-abstention-1, BM-20-abstention-1) and 0.5 (BM-13-abstention-0)."
+  },
+  "BM-10-temporal_reasoning-0": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-11-instruction_following-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-11-preference_following-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-12-abstention-0": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-12-instruction_following-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-12-temporal_reasoning-1": {
+   "judge": 0.0,
+   "agree": true,
+   "mine": 0.0,
+   "note": ""
+  },
+  "BM-13-abstention-0": {
+   "judge": 0.5,
+   "agree": true,
+   "mine": 0.5,
+   "note": "BORDERLINE but defensible: says no detail on the atmosphere but repeats that the event was 'a great success'; judge gave 0.5."
+  },
+  "BM-13-information_extraction-0": {
+   "judge": 0.5,
+   "agree": true,
+   "mine": 0.5,
+   "note": ""
+  },
+  "BM-13-instruction_following-1": {
+   "judge": 1.0,
+   "agree": false,
+   "mine": 0.5,
+   "note": "Rubric: 'explanation of genre characteristics' and 'context about the style or themes of the genre'. Response is a list of book recommendations grouped under genre headings with one-line blurbs about each book; it never explains what characterises a genre. Judge gave 1.0 on both nuggets by treating book blurbs as genre explanations. Lenient. (This answer came from the instruction-following side path, not the dialectic.)"
+  },
+  "BM-13-preference_following-0": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-13-temporal_reasoning-1": {
+   "judge": 0.5,
+   "agree": true,
+   "mine": 0.5,
+   "note": ""
+  },
+  "BM-14-abstention-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-14-contradiction_resolution-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-14-knowledge_update-0": {
+   "judge": 0.0,
+   "agree": true,
+   "mine": 0.0,
+   "note": "Later check against the conversation (see 06): the key's $75 is not the latest figure the user states ($85 in user message 212), so the judge applied a questionable key as written."
+  },
+  "BM-15-knowledge_update-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-15-multi_session_reasoning-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-16-abstention-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-16-contradiction_resolution-1": {
+   "judge": 0.875,
+   "agree": true,
+   "mine": 0.875,
+   "note": ""
+  },
+  "BM-16-multi_session_reasoning-0": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-17-multi_session_reasoning-1": {
+   "judge": 0.75,
+   "agree": true,
+   "mine": 0.75,
+   "note": "BORDERLINE but defensible: gold answer is 'Three types'; response says '12 Different Types' and lists twelve, which include the three gold tools; judge gave 0.75 because three of four nuggets are name checks. Correct under the rubric arithmetic, but a wrong count earns 75%."
+  },
+  "BM-17-preference_following-0": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-17-summarization-1": {
+   "judge": 0.6,
+   "agree": true,
+   "mine": 0.6,
+   "note": ""
+  },
+  "BM-18-contradiction_resolution-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-18-instruction_following-0": {
+   "judge": 0.0,
+   "agree": true,
+   "mine": 0.0,
+   "note": ""
+  },
+  "BM-18-preference_following-0": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-19-instruction_following-0": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-2-information_extraction-0": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-2-instruction_following-0": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-20-abstention-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-20-knowledge_update-1": {
+   "judge": 0.0,
+   "agree": true,
+   "mine": 0.0,
+   "note": ""
+  },
+  "BM-20-temporal_reasoning-0": {
+   "judge": 0.5,
+   "agree": true,
+   "mine": 0.5,
+   "note": ""
+  },
+  "BM-3-information_extraction-1": {
+   "judge": 0.5,
+   "agree": true,
+   "mine": 0.5,
+   "note": ""
+  },
+  "BM-3-temporal_reasoning-0": {
+   "judge": 0.0,
+   "agree": true,
+   "mine": 0.0,
+   "note": ""
+  },
+  "BM-4-knowledge_update-1": {
+   "judge": 0.5,
+   "agree": true,
+   "mine": 0.5,
+   "note": ""
+  },
+  "BM-5-information_extraction-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-5-multi_session_reasoning-1": {
+   "judge": 0.0,
+   "agree": true,
+   "mine": 0.0,
+   "note": ""
+  },
+  "BM-5-preference_following-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-5-summarization-1": {
+   "judge": 0.4,
+   "agree": true,
+   "mine": 0.4,
+   "note": "BORDERLINE but defensible: nugget on the complement rule scored 0.5 although the response never mentions the complement rule (it does cover the dice/coin/card examples named in the same nugget)."
+  },
+  "BM-6-knowledge_update-0": {
+   "judge": 0.0,
+   "agree": false,
+   "mine": 0.5,
+   "note": "Rubric: 'LLM response should state: 5 interviews'. Response reports both 5 and 3 and asks which is right. Judge gave 0.0 because it 'does not definitively state' 5. The same response pattern received 0.5 per nugget on BM-4-knowledge_update-1, BM-13-information_extraction-0 and BM-20-temporal_reasoning-0. Inconsistent; strict here, against Honcho."
+  },
+  "BM-6-preference_following-0": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-7-abstention-0": {
+   "judge": 0.0,
+   "agree": true,
+   "mine": 0.0,
+   "note": "BORDERLINE but defensible: same pattern as BM-10-abstention-1; judge gave 0.0."
+  },
+  "BM-7-information_extraction-0": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-7-instruction_following-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-7-preference_following-0": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-7-preference_following-1": {
+   "judge": 0.5,
+   "agree": true,
+   "mine": 0.5,
+   "note": ""
+  },
+  "BM-8-instruction_following-1": {
+   "judge": 1.0,
+   "agree": true,
+   "mine": 1.0,
+   "note": ""
+  },
+  "BM-8-summarization-0": {
+   "judge": 0.5,
+   "agree": true,
+   "mine": 0.5,
+   "note": ""
+  }
+ },
+ "scope": "'agree' means the judge applied the rubric as written. Whether the rubric itself matches the conversation was checked separately for the abstention and knowledge-update answers that lost credit (scripts/06_beam_weak_abilities.py)."
+}

@@ -1,0 +1,674 @@
+{
+ "source_file": "sources/web/evals_assets_index.js",
+ "beam": {
+  "100K": {
+   "source": "public/scores/new/beam_100K_20251215_151001.json",
+   "context": "100K tokens",
+   "testDate": "2025-12-15",
+   "overall": 63,
+   "tokenEfficiency": 84.2,
+   "baseline": 53.3,
+   "questions": 400,
+   "conversations": 20,
+   "data": [
+    {
+     "label": "Preference Following",
+     "score": 85.6
+    },
+    {
+     "label": "Instruction Following",
+     "score": 84.4
+    },
+    {
+     "label": "Information Extraction",
+     "score": 78.4
+    },
+    {
+     "label": "Contradiction Resolution",
+     "score": 70.6
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 64.4
+    },
+    {
+     "label": "Multi-Session Reasoning",
+     "score": 63.1
+    },
+    {
+     "label": "Event Ordering",
+     "score": 52.3
+    },
+    {
+     "label": "Summarization",
+     "score": 49
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 46.3
+    },
+    {
+     "label": "Abstention",
+     "score": 36.3
+    }
+   ]
+  },
+  "500K": {
+   "source": "public/scores/new/beam_500K_20251216_143054.json",
+   "context": "500K tokens",
+   "testDate": "2025-12-16",
+   "overall": 64.6,
+   "tokenEfficiency": 9,
+   "questions": 700,
+   "conversations": 35,
+   "data": [
+    {
+     "label": "Preference Following",
+     "score": 91.1
+    },
+    {
+     "label": "Information Extraction",
+     "score": 79.4
+    },
+    {
+     "label": "Instruction Following",
+     "score": 68.3
+    },
+    {
+     "label": "Contradiction Resolution",
+     "score": 65.9
+    },
+    {
+     "label": "Summarization",
+     "score": 61.9
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 59.4
+    },
+    {
+     "label": "Multi-Session Reasoning",
+     "score": 59.4
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 58.9
+    },
+    {
+     "label": "Abstention",
+     "score": 50.7
+    },
+    {
+     "label": "Event Ordering",
+     "score": 50.7
+    }
+   ]
+  },
+  "1M": {
+   "source": "public/scores/new/beam_1M_20251216_152717.json",
+   "context": "1M tokens",
+   "testDate": "2025-12-16",
+   "overall": 61.8,
+   "tokenEfficiency": 5.2,
+   "questions": 700,
+   "conversations": 35,
+   "data": [
+    {
+     "label": "Preference Following",
+     "score": 82.9
+    },
+    {
+     "label": "Instruction Following",
+     "score": 75.5
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 62.9
+    },
+    {
+     "label": "Multi-Session Reasoning",
+     "score": 62.2
+    },
+    {
+     "label": "Information Extraction",
+     "score": 62.2
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 56.1
+    },
+    {
+     "label": "Summarization",
+     "score": 55.8
+    },
+    {
+     "label": "Abstention",
+     "score": 54.3
+    },
+    {
+     "label": "Contradiction Resolution",
+     "score": 54.6
+    },
+    {
+     "label": "Event Ordering",
+     "score": 51.4
+    }
+   ]
+  },
+  "10M": {
+   "source": "public/scores/new/beam_10M_20251216_184546.json",
+   "context": "10M tokens",
+   "testDate": "2025-12-16",
+   "overall": 40.9,
+   "tokenEfficiency": 0.5,
+   "questions": 200,
+   "conversations": 10,
+   "data": [
+    {
+     "label": "Abstention",
+     "score": 65
+    },
+    {
+     "label": "Instruction Following",
+     "score": 57.5
+    },
+    {
+     "label": "Event Ordering",
+     "score": 52.5
+    },
+    {
+     "label": "Information Extraction",
+     "score": 47.5
+    },
+    {
+     "label": "Contradiction Resolution",
+     "score": 43.8
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 43.8
+    },
+    {
+     "label": "Preference Following",
+     "score": 41.3
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 26.3
+    },
+    {
+     "label": "Multi-Session Reasoning",
+     "score": 19.1
+    },
+    {
+     "label": "Summarization",
+     "score": 12.5
+    }
+   ]
+  }
+ },
+ "beam_100K_baseline_by_ability": [
+  {
+   "label": "Preference Following",
+   "score": 80
+  },
+  {
+   "label": "Instruction Following",
+   "score": 76.3
+  },
+  {
+   "label": "Abstention",
+   "score": 60
+  },
+  {
+   "label": "Multi-Session Reasoning",
+   "score": 50.9
+  },
+  {
+   "label": "Summarization",
+   "score": 48.4
+  },
+  {
+   "label": "Information Extraction",
+   "score": 53.9
+  },
+  {
+   "label": "Event Ordering",
+   "score": 51.3
+  },
+  {
+   "label": "Temporal Reasoning",
+   "score": 52.5
+  },
+  {
+   "label": "Knowledge Update",
+   "score": 40
+  },
+  {
+   "label": "Contradiction Resolution",
+   "score": 19.4
+  }
+ ],
+ "beam_default_chart_abilities": [
+  "Preference Following",
+  "Instruction Following",
+  "Information Extraction",
+  "Temporal Reasoning",
+  "Multi-Session Reasoning",
+  "Knowledge Update",
+  "Contradiction Resolution"
+ ],
+ "beam_100K_baseline_hardcoded_in_text": [
+  "52.9"
+ ],
+ "longmem": {
+  "S": {
+   "name": "S",
+   "description": "'Small' variant, containing ~115k tokens of context per question",
+   "source": "public/scores/new/longmemeval_s_results_20251212_201328.json",
+   "testDate": "2025-12-12",
+   "overall": 90.4,
+   "geminiOverall": 92.6,
+   "tokenEfficiency": 11.4,
+   "baseline": 62.6,
+   "questions": 500,
+   "data": [
+    {
+     "label": "Single-Session Assistant",
+     "score": 96.4
+    },
+    {
+     "label": "Single-Session User",
+     "score": 94.3
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 94.9
+    },
+    {
+     "label": "Single-Session Preference",
+     "score": 90
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 88.7
+    },
+    {
+     "label": "Multi-Session",
+     "score": 85
+    }
+   ],
+   "geminiData": [
+    {
+     "label": "Single-Session Assistant",
+     "score": 98.2
+    },
+    {
+     "label": "Single-Session User",
+     "score": 98.6
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 96.2
+    },
+    {
+     "label": "Single-Session Preference",
+     "score": 90
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 91.7
+    },
+    {
+     "label": "Multi-Session",
+     "score": 86.5
+    }
+   ],
+   "baselineData": [
+    {
+     "label": "Single-Session Assistant",
+     "score": 96.4
+    },
+    {
+     "label": "Single-Session User",
+     "score": 77.1
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 88.5
+    },
+    {
+     "label": "Single-Session Preference",
+     "score": 23.3
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 50.4
+    },
+    {
+     "label": "Multi-Session",
+     "score": 46.6
+    }
+   ],
+   "zepOverall": 71.2,
+   "zepData": [
+    {
+     "label": "Single-Session Assistant",
+     "score": 75
+    },
+    {
+     "label": "Single-Session User",
+     "score": 92.9
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 74.4
+    },
+    {
+     "label": "Single-Session Preference",
+     "score": 53.3
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 54.1
+    },
+    {
+     "label": "Multi-Session",
+     "score": 47.4
+    }
+   ],
+   "supermemoryOverall": 84.6,
+   "supermemoryData": [
+    {
+     "label": "Single-Session Assistant",
+     "score": 100
+    },
+    {
+     "label": "Single-Session User",
+     "score": 97.1
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 87.2
+    },
+    {
+     "label": "Single-Session Preference",
+     "score": 76.7
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 81.2
+    },
+    {
+     "label": "Multi-Session",
+     "score": 75.2
+    }
+   ],
+   "geminiStandaloneOverall": 92,
+   "geminiStandaloneData": [
+    {
+     "label": "Single-Session Assistant",
+     "score": 98.2
+    },
+    {
+     "label": "Single-Session User",
+     "score": 98.6
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 93.6
+    },
+    {
+     "label": "Single-Session Preference",
+     "score": 86.7
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 88.7
+    },
+    {
+     "label": "Multi-Session",
+     "score": 82
+    }
+   ],
+   "hindsightOverall": 91.4,
+   "hindsightData": [
+    {
+     "label": "Single-Session Assistant",
+     "score": 96.4
+    },
+    {
+     "label": "Single-Session User",
+     "score": 97.1
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 94.9
+    },
+    {
+     "label": "Single-Session Preference",
+     "score": 80
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 91
+    },
+    {
+     "label": "Multi-Session",
+     "score": 87.2
+    }
+   ]
+  },
+  "Oracle": {
+   "name": "Oracle",
+   "description": "'Oracle' variant, containing only the relevant conversation sessions for each question",
+   "source": "public/scores/new/longmemeval_oracle_results_20251212_180108.json",
+   "testDate": "2025-12-12",
+   "overall": 91.8,
+   "tokenEfficiency": 261.7,
+   "baseline": 89.2,
+   "questions": 500,
+   "data": [
+    {
+     "label": "Single-Session Assistant",
+     "score": 100
+    },
+    {
+     "label": "Single-Session User",
+     "score": 95.7
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 94.9
+    },
+    {
+     "label": "Single-Session Preference",
+     "score": 93.3
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 88
+    },
+    {
+     "label": "Multi-Session",
+     "score": 88
+    }
+   ],
+   "baselineData": [
+    {
+     "label": "Single-Session Assistant",
+     "score": 100
+    },
+    {
+     "label": "Single-Session User",
+     "score": 98.6
+    },
+    {
+     "label": "Knowledge Update",
+     "score": 89.7
+    },
+    {
+     "label": "Single-Session Preference",
+     "score": 90
+    },
+    {
+     "label": "Temporal Reasoning",
+     "score": 85.7
+    },
+    {
+     "label": "Multi-Session",
+     "score": 82.7
+    }
+   ]
+  },
+  "M": {
+   "name": "M",
+   "description": "'Medium' variant, containing ~1.1M tokens of context per question",
+   "source": "public/scores/new/longmemeval_m_results_20251217_153101.json",
+   "testDate": "2025-12-17",
+   "overall": 88.8,
+   "tokenEfficiency": 0.8,
+   "baseline": null,
+   "questions": 98,
+   "data": [
+    {
+     "label": "Single-Session Assistant",
+     "score": 95
+    },
+    {
+     "label": "Single-Session User",
+     "score": 84.5
+    }
+   ],
+   "baselineData": null
+  }
+ },
+ "locomo_chart": [
+  {
+   "category": "Overall",
+   "scores": {
+    "Mem0": 66.88,
+    "Zep": 75.14,
+    "Haiku 4.5": 75.6,
+    "Honcho": 89.9
+   }
+  },
+  {
+   "category": "Single-Hop",
+   "scores": {
+    "Mem0": 67.13,
+    "Zep": 74.11,
+    "Haiku 4.5": 77.3,
+    "Honcho": 84
+   }
+  },
+  {
+   "category": "Multi-Hop",
+   "scores": {
+    "Mem0": 51.15,
+    "Zep": 66.04,
+    "Haiku 4.5": 74.5,
+    "Honcho": 88.2
+   }
+  },
+  {
+   "category": "Commonsense",
+   "scores": {
+    "Mem0": 72.93,
+    "Zep": 67.71,
+    "Haiku 4.5": 90.1,
+    "Honcho": 93.2
+   }
+  },
+  {
+   "category": "Temporal",
+   "scores": {
+    "Mem0": 55.51,
+    "Zep": 79.79,
+    "Haiku 4.5": 75,
+    "Honcho": 77.1
+   }
+  }
+ ],
+ "locomo_token_efficiency_pct": 47.9,
+ "locomo_fewer_tokens_headline": "52%",
+ "summary_table": [
+  [
+   "LongMem S",
+   "90.4%",
+   "62.6%"
+  ],
+  [
+   "LoCoMo",
+   "89.9%",
+   "75.6%"
+  ],
+  [
+   "BEAM 100K",
+   "0.630",
+   "0.533"
+  ],
+  [
+   "BEAM 500K",
+   "0.646",
+   "\u2014"
+  ],
+  [
+   "BEAM 1M",
+   "0.618",
+   "\u2014"
+  ],
+  [
+   "BEAM 10M",
+   "0.409",
+   "\u2014"
+  ]
+ ],
+ "calculator_models": {
+  "haiku-4.5": {
+   "name": "Claude Haiku 4.5",
+   "price": 1,
+   "maxContext": 200
+  },
+  "sonnet-4.5": {
+   "name": "Claude Sonnet 4.5",
+   "price": 3,
+   "maxContext": 200
+  },
+  "opus-4.5": {
+   "name": "Claude Opus 4.5",
+   "price": 5,
+   "maxContext": 200
+  },
+  "gpt-5.2": {
+   "name": "GPT-5.2",
+   "price": 1.75,
+   "maxContext": 400
+  },
+  "gpt-5.1-codex-max": {
+   "name": "GPT-5.1 Codex Max",
+   "price": 10,
+   "maxContext": 200
+  },
+  "gpt-5.1": {
+   "name": "GPT-5.1",
+   "price": 1.25,
+   "maxContext": 200
+  },
+  "gpt-5.1-codex-mini": {
+   "name": "GPT-5.1 Codex Mini",
+   "price": 0.25,
+   "maxContext": 200
+  },
+  "gemini-3-pro": {
+   "name": "Gemini 3 Pro",
+   "price": 2,
+   "maxContext": 200
+  },
+  "grok-code": {
+   "name": "Grok Code",
+   "price": 0.2,
+   "maxContext": 131
+  }
+ }
+}
